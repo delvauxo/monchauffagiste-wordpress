@@ -1,0 +1,31 @@
+@media (max-width: 767px) {
+  .sc_testimonials_qw-big .sc_testimonials_item_author .sc_testimonials_item_author_data .sc_testimonials_item_author_title,
+  .sc_testimonials_qw-date .sc_testimonials_item_author .sc_testimonials_item_author_data .sc_testimonials_item_author_title {
+    font-size: 17px;
+  }
+
+  .sc_services_qw-card .sc_services_item .sc_services_item_text,
+  .sc_services_qw-nodes .sc_services_item .sc_services_item_text,
+  .sc_services_qw-panel .sc_services_item .sc_services_item_text,
+  .sc_services_qw-plaque .sc_services_item .sc_services_item_text,
+  .sc_services_qw-stylish .sc_services_item .sc_services_item_text,
+  .sc_services_qw-tricolore .sc_services_item .sc_services_item_text {
+    font-size: 1rem;
+  }
+}
+@media (max-width: 479px) {
+  .sc_portfolio.sc_portfolio_qw-simple .slider_outer_one .slider-slide .sc_portfolio_item_content .post_title {
+    font-size: 1.133em;
+  }
+
+  .sc_testimonials_qw-date .sc_testimonials_item_content .sc_testimonials_item_date,
+  .sc_testimonials_qw-date .sc_testimonials_item_author .sc_testimonials_item_author_data .sc_testimonials_item_author_subtitle {
+    font-size: 15px;
+  }
+
+  .sc_testimonials_qw-big .sc_testimonials_item_author .sc_testimonials_item_author_data .sc_testimonials_item_author_subtitle {
+    font-size: 15px;
+  }
+}
+
+/*# sourceMappingURL=trx_addons-qw-extension-responsive.css.map */

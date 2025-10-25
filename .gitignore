@@ -45,3 +45,6 @@ yarn.lock
 # Composer
 /vendor/
 composer.lock
+
+# Temporary files
+wetransfer_*/
